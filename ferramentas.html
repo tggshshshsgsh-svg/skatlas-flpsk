@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="pt-BR" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ferramentas — FLPSK</title>
+<meta name="description" content="23.376 ferramentas de segurança, OSINT, redes, forense e automação em 37 categorias, com descrição, busca e filtro.">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#060607">
+<meta property="og:title" content="Ferramentas — FLPSK">
+<meta property="og:description" content="23.376 ferramentas de segurança, OSINT, redes, forense e automação em 37 categorias, com descrição, busca e filtro.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23060607'/%3E%3Cpath d='M18 46 46 18' stroke='%23c8ff4d' stroke-width='4'/%3E%3Crect x='14' y='42' width='8' height='8' fill='%23c8ff4d'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap">
+<script>(function(){var d=document.documentElement;d.className=d.className.replace('no-js','js');try{if(sessionStorage.getItem('flpsk:boot'))d.classList.add('booted');}catch(e){}})();</script>
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<div class="grid-bg" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<header class="site-header" id="header">
+  <a class="logo" href="index.html" aria-label="FLPSK, início">
+    <span class="logo-glyph" aria-hidden="true"></span>
+    <span>flpsk<small>índice</small></span>
+  </a>
+  <nav class="nav" aria-label="Navegação principal">
+    <a href="modulos.html">Módulos</a><a href="ferramentas.html" aria-current="page">Ferramentas</a><a href="metodo.html">Método</a><a href="sobre.html">Sobre</a>
+  </nav>
+  <div class="header-right">
+    <span class="status"><i aria-hidden="true"></i> sistema online</span>
+    <button class="menu-btn" type="button" aria-label="Abrir menu" aria-controls="menu" aria-expanded="false" data-open-menu>
+      <span class="bars" aria-hidden="true"><span></span><span></span></span>
+      menu
+    </button>
+  </div>
+</header>
+
+<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu principal" aria-hidden="true">
+  <div class="menu-head">
+    <a class="logo" href="index.html" data-menu-link>
+      <span class="logo-glyph" aria-hidden="true"></span>
+      <span>flpsk<small>índice</small></span>
+    </a>
+    <button class="menu-close" type="button" data-close-menu>[ fechar ]</button>
+  </div>
+  <div class="menu-body">
+    <ul class="menu-list">
+      <li style="--i:0"><a class="menu-link" href="index.html"><span class="mi">01</span><span class="mt">Início</span><span class="md">superfície</span></a></li>
+      <li style="--i:1"><a class="menu-link" href="modulos.html"><span class="mi">02</span><span class="mt">Módulos</span><span class="md">o arsenal</span></a></li>
+      <li style="--i:2"><a class="menu-link" href="ferramentas.html" aria-current="page"><span class="mi">03</span><span class="mt">Ferramentas</span><span class="md">página atual</span></a></li>
+      <li style="--i:3"><a class="menu-link" href="metodo.html"><span class="mi">04</span><span class="mt">Método</span><span class="md">como pensamos</span></a></li>
+      <li style="--i:4"><a class="menu-link" href="sobre.html"><span class="mi">05</span><span class="mt">Sobre</span><span class="md">quem faz</span></a></li>
+    </ul>
+  </div>
+  <div class="menu-foot">
+    <div class="credits"><span>criado por <b>@SkAtlas / @flpsk</b></span><span>v1.0 — 2026</span></div>
+    <span class="esc">esc para fechar</span>
+  </div>
+</div>
+
+<main id="conteudo">
+  <section class="page-head">
+    <div class="kicker" data-reveal><b>(03)</b> ferramentas</div>
+    <h1 data-reveal style="--hd:.06s">Todo o arsenal, <em>em uma página</em>.</h1>
+    <p class="page-lede" data-reveal style="--hd:.12s">23.376 ferramentas organizadas em 37 categorias, com busca instantânea, descrição do que cada uma faz e link oficial. Uso apenas em atividades legais e autorizadas.</p>
+    <div class="page-meta" data-reveal style="--hd:.18s"><span>23.376 ferramentas</span><span>37 categorias</span><span>busca instantânea</span><span>links oficiais</span></div>
+  </section>
+  <section class="tools" aria-label="Lista de ferramentas">
+    <div class="toolbar">
+      <label class="search" for="tools-search">
+        <span class="prompt" aria-hidden="true">$</span>
+        <input id="tools-search" type="search" placeholder="buscar por nome, descrição, domínio ou link" autocomplete="off" spellcheck="false" aria-label="Buscar ferramenta">
+      </label>
+      <label class="catselect">
+        <span class="visually-hidden">Filtrar por categoria</span>
+        <select id="tools-cat" aria-label="Filtrar por categoria"></select>
+      </label>
+      <span class="tools-count" id="tools-count" aria-live="polite"><b>23.376</b> / 23.376 ferramentas</span>
+    </div>
+    <ol class="tools-list" id="tools-list"></ol>
+    <p class="tools-empty" id="tools-empty" hidden>Nada encontrado para esse termo. Tente outro nome, descrição, domínio ou limpe o filtro.</p>
+    <div class="tools-more" id="tools-more-wrap" hidden><button type="button" id="tools-more">carregar mais</button></div>
+    <p class="tools-note">índice consolidado a partir de listas abertas · verifique licença e termos de cada projeto antes do uso.</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-top">
+    <nav class="footer-nav" aria-label="Navegação do rodapé">
+      <a href="index.html">Início</a>
+      <a href="modulos.html">Módulos</a>
+      <a href="ferramentas.html">Ferramentas</a>
+      <a href="metodo.html">Método</a>
+      <a href="sobre.html">Sobre</a>
+    </nav>
+    <div class="footer-note">local time <b id="clock">--:--:--</b> BRT<br>feito à mão, sem ruído</div>
+  </div>
+  <div class="footer-mark" aria-hidden="true">FLPSK</div>
+  <div class="footer-bottom">
+    <span>© <span id="year">2026</span> flpsk — criado por <b>@SkAtlas / @flpsk</b></span>
+    <span>sem cookies / sem analytics</span>
+  </div>
+</footer>
+<script src="assets/tools.js"></script>
+<script src="assets/site.js"></script>
+</body>
+</html>
